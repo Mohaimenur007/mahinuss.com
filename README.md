@@ -1,7 +1,7 @@
 <h1 align="center">mahinuss · 3D Portfolio</h1>
 
 <p align="center">
-  <a href="https://mohaimenur007.github.io"><img src="https://img.shields.io/badge/live-mahinuss.com-e8473a?style=flat" alt="Live site: mahinuss.com"></a>
+  <a href="https://mohaimenur007.github.io/mahinuss.com/"><img src="https://img.shields.io/badge/live-mahinuss.com-e8473a?style=flat" alt="Live site: mahinuss.com"></a>
   <img src="https://img.shields.io/badge/three.js-r128-000000?style=flat&logo=three.js&logoColor=white" alt="three.js r128">
   <img src="https://img.shields.io/badge/HTML%20%2B%20CSS%20%2B%20JS-single%20file-0b221c?style=flat" alt="Single file">
 </p>
@@ -9,7 +9,7 @@
 <p align="center"><b>Scroll to fly across the Bengal delta. Each stop is a part of my work.</b></p>
 
 <p align="center">
-  <a href="https://mohaimenur007.github.io">Live site</a> |
+  <a href="https://mohaimenur007.github.io/mahinuss.com/">Live site</a> |
   <a href="#stops">Stops</a> |
   <a href="#run-it-locally">Run locally</a> |
   <a href="#edit-it">Edit</a> |
